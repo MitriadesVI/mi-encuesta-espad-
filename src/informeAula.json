@@ -1,0 +1,94 @@
+{
+  "title": "Informe de Aula",
+  "pages": [
+    {
+      "name": "Datos de Identificación y Asistencia",
+      "questions": [
+        { "id": "CRs", "text": "Nombre de la escuela", "type": "text" },
+        { "id": "CRc", "text": "Clase / grupo", "type": "text" },
+        { "id": "CR01", "text": "Fecha", "type": "date" },
+        { "id": "CR02", "text": "Alumnos presentes (número)", "type": "numericGrid", "fields": [
+            { "id": "CR02a", "label": "Chicos" },
+            { "id": "CR02b", "label": "Chicas" }
+        ]},
+        { "id": "CR03", "text": "Alumnos ausentes (número)", "type": "numericGrid", "fields": [
+            { "id": "CR03a", "label": "Chicos" },
+            { "id": "CR03b", "label": "Chicas" }
+        ]},
+        { "id": "CR04", "text": "Motivos de las ausencias: Con permiso/ autorización justificada (número)", "type": "numericGrid", "fields": [
+            { "id": "CR04a", "label": "Chicos" },
+            { "id": "CR04b", "label": "Chicas" }
+        ]},
+        { "id": "CR05", "text": "Motivos de las ausencias: Sin permiso/ sin justificación (número)", "type": "numericGrid", "fields": [
+            { "id": "CR05a", "label": "Chicos" },
+            { "id": "CR05b", "label": "Chicas" }
+        ]},
+        { "id": "CR06", "text": "Motivos de las ausencias: No sabe (número)", "type": "numericGrid", "fields": [
+            { "id": "CR06a", "label": "Chicos" },
+            { "id": "CR06b", "label": "Chicas" }
+        ]},
+        {
+          "id": "CR07",
+          "text": "¿Hubo alumnos que se negaron a participar?",
+          "type": "singleChoice",
+          "options": [
+            { "value": 1, "label": "No" },
+            { "value": 2, "label": "Sí" }
+          ],
+          "followUp": {
+            "onValue": 2,
+            "question": {
+              "id": "CR07a",
+              "text": "¿Cuántos?",
+              "type": "numeric"
+            }
+          }
+        },
+        {
+          "id": "CR11",
+          "text": "¿Observó algún problema de orden por parte de los estudiantes durante la realización de la encuesta?",
+          "type": "singleChoice",
+          "options": [
+            { "value": 1, "label": "No" },
+            { "value": 2, "label": "Sí, de algunos estudiantes" },
+            { "value": 3, "label": "Sí, de menos de la mitad de los estudiantes" },
+            { "value": 4, "label": "Sí, de aproximadamente la mitad de los estudiantes" },
+            { "value": 5, "label": "Sí, de más de la mitad de los estudiantes" }
+          ]
+        },
+        {
+          "id": "CR12",
+          "text": "¿Cree que los estudiantes completaron la encuesta con seriedad?",
+          "type": "singleChoice",
+          "options": [
+            { "value": 1, "label": "Sí, todos" },
+            { "value": 2, "label": "Casi todos ellos" },
+            { "value": 3, "label": "La mayoría de ellos" },
+            { "value": 4, "label": "Aproximadamente la mitad de ellos" },
+            { "value": 5, "label": "Menos de la mitad" },
+            { "value": 6, "label": "Casi ninguno de ellos" },
+            { "value": 7, "label": "Ninguno de ellos" }
+          ]
+        },
+        {
+          "id": "CR13",
+          "text": "¿Cree que a los estudiantes les resultó fácil o difícil contestar al cuestionario?",
+          "type": "singleChoice",
+          "options": [
+            { "value": 1, "label": "Muy fácil" },
+            { "value": 2, "label": "Bastante fácil" },
+            { "value": 3, "label": "Ni fácil ni difícil" },
+            { "value": 4, "label": "Bastante difícil" },
+            { "value": 5, "label": "Muy difícil" }
+          ]
+        },
+        { "id": "CR14", "text": "¿Cuánto tiempo estaba programado para realizar la encuesta? (Minutos)", "type": "numeric" },
+        { "id": "CR15a", "text": "¿Cuánto tiempo tardó el primer estudiante en completar la encuesta? (Minutos)", "type": "numeric" },
+        { "id": "CR15b", "text": "¿Y el último? (Minutos)", "type": "numeric" },
+        { "id": "CR16", "text": "Comentarios personales", "type": "textarea" },
+        { "id": "CR17", "text": "Nombre del encuestador (letras mayúsculas, por favor)", "type": "text" },
+        { "id": "CR18", "text": "Apellido del encuestador (letras mayúsculas, por favor)", "type": "text" }
+      ]
+    }
+  ]
+}
